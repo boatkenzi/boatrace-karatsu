@@ -34,12 +34,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: 検証テスト
-        run: python -m unittest discover -s tests -v
       - name: 収集環境セットアップ
         run: |
           python -m pip install -r requirements.txt
           if command -v google-chrome >/dev/null; then google-chrome --version; else python -m playwright install --with-deps chromium; fi
+      - name: 検証テスト
+        run: python -m unittest discover -s tests -v
       - name: からつ公式・全国公式を取得
         env:
           EVENT_SCHEDULE: ${{ github.event.schedule }}
