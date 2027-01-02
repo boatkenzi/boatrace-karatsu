@@ -22692,8 +22692,8 @@
             }
           },
           "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-syussou&nthday=20270102&race=11",
-          "collected_at": "2027-01-01T21:50:35+09:00",
-          "phase": "prefetch",
+          "collected_at": "2027-01-02T13:40:33+09:00",
+          "phase": "live",
           "detail": "公式番組表と登録番号を照合済み"
         },
         "racer_stats": {
@@ -22707,12 +22707,12 @@
               "local_2rate": 64.2,
               "f_l": ""
             },
-            "4": {
-              "average_st": 0.17,
-              "national_win": 5.06,
-              "national_2rate": 30.8,
-              "local_win": 4.6,
-              "local_2rate": 22.3,
+            "3": {
+              "average_st": 0.19,
+              "national_win": 5.19,
+              "national_2rate": 32.4,
+              "local_win": 4.19,
+              "local_2rate": 20.0,
               "f_l": ""
             },
             "6": {
@@ -22723,6 +22723,14 @@
               "local_2rate": 29.3,
               "f_l": ""
             },
+            "2": {
+              "average_st": 0.14,
+              "national_win": 6.95,
+              "national_2rate": 54.4,
+              "local_win": 6.98,
+              "local_2rate": 53.9,
+              "f_l": ""
+            },
             "5": {
               "average_st": 0.18,
               "national_win": 5.96,
@@ -22731,26 +22739,18 @@
               "local_2rate": 37.8,
               "f_l": ""
             },
-            "3": {
-              "average_st": 0.19,
-              "national_win": 5.19,
-              "national_2rate": 32.4,
-              "local_win": 4.19,
-              "local_2rate": 20.0,
-              "f_l": ""
-            },
-            "2": {
-              "average_st": 0.14,
-              "national_win": 6.95,
-              "national_2rate": 54.4,
-              "local_win": 6.98,
-              "local_2rate": 53.9,
+            "4": {
+              "average_st": 0.17,
+              "national_win": 5.06,
+              "national_2rate": 30.8,
+              "local_win": 4.6,
+              "local_2rate": 22.3,
               "f_l": ""
             }
           },
           "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-syussou&nthday=20270102&race=11",
-          "collected_at": "2027-01-01T21:50:35+09:00",
-          "phase": "prefetch"
+          "collected_at": "2027-01-02T13:40:33+09:00",
+          "phase": "live"
         },
         "motor_rate": {
           "status": "verified",
@@ -22759,30 +22759,30 @@
               "no": 48.0,
               "two_rate": 43.6
             },
-            "4": {
-              "no": 44.0,
-              "two_rate": 34.3
+            "3": {
+              "no": 10.0,
+              "two_rate": 30.9
             },
             "6": {
               "no": 54.0,
               "two_rate": 32.3
             },
+            "2": {
+              "no": 47.0,
+              "two_rate": 35.4
+            },
             "5": {
               "no": 45.0,
               "two_rate": 34.4
             },
-            "3": {
-              "no": 10.0,
-              "two_rate": 30.9
-            },
-            "2": {
-              "no": 47.0,
-              "two_rate": 35.4
+            "4": {
+              "no": 44.0,
+              "two_rate": 34.3
             }
           },
           "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-syussou&nthday=20270102&race=11",
-          "collected_at": "2027-01-01T21:50:35+09:00",
-          "phase": "prefetch"
+          "collected_at": "2027-01-02T13:40:33+09:00",
+          "phase": "live"
         },
         "meeting_results": {
           "status": "verified",
@@ -22845,54 +22845,54 @@
                 "st": 0.18
               }
             ],
-            "4": [
+            "3": [
               {
                 "day": "20261229",
+                "race": 11,
+                "finish": "1",
+                "technique": "ま差",
+                "course": 3,
+                "st": 0.16
+              },
+              {
+                "day": "20261230",
+                "race": 3,
+                "finish": "2",
+                "technique": "",
+                "course": 2,
+                "st": 0.18
+              },
+              {
+                "day": "20261230",
+                "race": 12,
+                "finish": "6",
+                "technique": "",
+                "course": 6,
+                "st": 0.22
+              },
+              {
+                "day": "20261231",
+                "race": 2,
+                "finish": "2",
+                "technique": "",
+                "course": 5,
+                "st": 0.05
+              },
+              {
+                "day": "20261231",
                 "race": 9,
                 "finish": "1",
                 "technique": "逃げ",
                 "course": 1,
-                "st": 0.22
-              },
-              {
-                "day": "20261230",
-                "race": 2,
-                "finish": "1",
-                "technique": "ま差",
-                "course": 4,
-                "st": 0.24
-              },
-              {
-                "day": "20261230",
-                "race": 10,
-                "finish": "3",
-                "technique": "",
-                "course": 2,
-                "st": 0.19
-              },
-              {
-                "day": "20261231",
-                "race": 7,
-                "finish": "5",
-                "technique": "",
-                "course": 4,
-                "st": 0.12
-              },
-              {
-                "day": "20261231",
-                "race": 12,
-                "finish": "4",
-                "technique": "",
-                "course": 3,
-                "st": 0.17
+                "st": 0.1
               },
               {
                 "day": "20270101",
-                "race": 6,
-                "finish": "3",
+                "race": 11,
+                "finish": "6",
                 "technique": "",
                 "course": 6,
-                "st": 0.19
+                "st": 0.22
               }
             ],
             "6": [
@@ -22943,106 +22943,6 @@
                 "technique": "",
                 "course": 2,
                 "st": 0.1
-              }
-            ],
-            "5": [
-              {
-                "day": "20261229",
-                "race": 2,
-                "finish": "1",
-                "technique": "逃げ",
-                "course": 1,
-                "st": 0.16
-              },
-              {
-                "day": "20261229",
-                "race": 9,
-                "finish": "3",
-                "technique": "",
-                "course": 4,
-                "st": 0.17
-              },
-              {
-                "day": "20261230",
-                "race": 7,
-                "finish": "2",
-                "technique": "",
-                "course": 3,
-                "st": 0.08
-              },
-              {
-                "day": "20261231",
-                "race": 5,
-                "finish": "5",
-                "technique": "",
-                "course": 3,
-                "st": 0.06
-              },
-              {
-                "day": "20261231",
-                "race": 12,
-                "finish": "3",
-                "technique": "",
-                "course": 2,
-                "st": 0.19
-              },
-              {
-                "day": "20270101",
-                "race": 10,
-                "finish": "4",
-                "technique": "",
-                "course": 6,
-                "st": 0.14
-              }
-            ],
-            "3": [
-              {
-                "day": "20261229",
-                "race": 11,
-                "finish": "1",
-                "technique": "ま差",
-                "course": 3,
-                "st": 0.16
-              },
-              {
-                "day": "20261230",
-                "race": 3,
-                "finish": "2",
-                "technique": "",
-                "course": 2,
-                "st": 0.18
-              },
-              {
-                "day": "20261230",
-                "race": 12,
-                "finish": "6",
-                "technique": "",
-                "course": 6,
-                "st": 0.22
-              },
-              {
-                "day": "20261231",
-                "race": 2,
-                "finish": "2",
-                "technique": "",
-                "course": 5,
-                "st": 0.05
-              },
-              {
-                "day": "20261231",
-                "race": 9,
-                "finish": "1",
-                "technique": "逃げ",
-                "course": 1,
-                "st": 0.1
-              },
-              {
-                "day": "20270101",
-                "race": 11,
-                "finish": "6",
-                "technique": "",
-                "course": 6,
-                "st": 0.22
               }
             ],
             "2": [
@@ -23102,11 +23002,111 @@
                 "course": 5,
                 "st": 0.17
               }
+            ],
+            "5": [
+              {
+                "day": "20261229",
+                "race": 2,
+                "finish": "1",
+                "technique": "逃げ",
+                "course": 1,
+                "st": 0.16
+              },
+              {
+                "day": "20261229",
+                "race": 9,
+                "finish": "3",
+                "technique": "",
+                "course": 4,
+                "st": 0.17
+              },
+              {
+                "day": "20261230",
+                "race": 7,
+                "finish": "2",
+                "technique": "",
+                "course": 3,
+                "st": 0.08
+              },
+              {
+                "day": "20261231",
+                "race": 5,
+                "finish": "5",
+                "technique": "",
+                "course": 3,
+                "st": 0.06
+              },
+              {
+                "day": "20261231",
+                "race": 12,
+                "finish": "3",
+                "technique": "",
+                "course": 2,
+                "st": 0.19
+              },
+              {
+                "day": "20270101",
+                "race": 10,
+                "finish": "4",
+                "technique": "",
+                "course": 6,
+                "st": 0.14
+              }
+            ],
+            "4": [
+              {
+                "day": "20261229",
+                "race": 9,
+                "finish": "1",
+                "technique": "逃げ",
+                "course": 1,
+                "st": 0.22
+              },
+              {
+                "day": "20261230",
+                "race": 2,
+                "finish": "1",
+                "technique": "ま差",
+                "course": 4,
+                "st": 0.24
+              },
+              {
+                "day": "20261230",
+                "race": 10,
+                "finish": "3",
+                "technique": "",
+                "course": 2,
+                "st": 0.19
+              },
+              {
+                "day": "20261231",
+                "race": 7,
+                "finish": "5",
+                "technique": "",
+                "course": 4,
+                "st": 0.12
+              },
+              {
+                "day": "20261231",
+                "race": 12,
+                "finish": "4",
+                "technique": "",
+                "course": 3,
+                "st": 0.17
+              },
+              {
+                "day": "20270101",
+                "race": 6,
+                "finish": "3",
+                "technique": "",
+                "course": 6,
+                "st": 0.19
+              }
             ]
           },
           "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-syussou&nthday=20270102&race=11",
-          "collected_at": "2027-01-01T21:50:35+09:00",
-          "phase": "prefetch",
+          "collected_at": "2027-01-02T13:40:33+09:00",
+          "phase": "live",
           "detail": "対象日より前の結果だけを保存"
         },
         "comments": {
@@ -23309,35 +23309,798 @@
           "phase": "prefetch"
         },
         "ability": {
-          "status": "missing",
-          "value": null,
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 67.0,
+              "lane_win_rate": 8.9,
+              "lane_average_st": 0.1,
+              "lane_compatibility": {
+                "filled": 5,
+                "max": 5,
+                "segments": [
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": true
+                  }
+                ]
+              },
+              "start_power": {
+                "filled": 7,
+                "max": 8,
+                "segments": [
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  }
+                ]
+              }
+            },
+            "2": {
+              "index": 53.0,
+              "lane_win_rate": 6.5,
+              "lane_average_st": 0.14,
+              "lane_compatibility": {
+                "filled": 4,
+                "max": 5,
+                "segments": [
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  }
+                ]
+              },
+              "start_power": {
+                "filled": 5,
+                "max": 8,
+                "segments": [
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  }
+                ]
+              }
+            },
+            "3": {
+              "index": 47.0,
+              "lane_win_rate": 6.0,
+              "lane_average_st": 0.13,
+              "lane_compatibility": {
+                "filled": 3,
+                "max": 5,
+                "segments": [
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  }
+                ]
+              },
+              "start_power": {
+                "filled": 6,
+                "max": 8,
+                "segments": [
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  }
+                ]
+              }
+            },
+            "4": {
+              "index": 50.0,
+              "lane_win_rate": 4.0,
+              "lane_average_st": 0.17,
+              "lane_compatibility": {
+                "filled": 2,
+                "max": 5,
+                "segments": [
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  }
+                ]
+              },
+              "start_power": {
+                "filled": 4,
+                "max": 8,
+                "segments": [
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  }
+                ]
+              }
+            },
+            "5": {
+              "index": 51.0,
+              "lane_win_rate": 5.2,
+              "lane_average_st": 0.17,
+              "lane_compatibility": {
+                "filled": 2,
+                "max": 5,
+                "segments": [
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  }
+                ]
+              },
+              "start_power": {
+                "filled": 4,
+                "max": 8,
+                "segments": [
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  }
+                ]
+              }
+            },
+            "6": {
+              "index": 49.0,
+              "lane_win_rate": 3.6,
+              "lane_average_st": 0.19,
+              "lane_compatibility": {
+                "filled": 1,
+                "max": 5,
+                "segments": [
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  }
+                ]
+              },
+              "start_power": {
+                "filled": 3,
+                "max": 8,
+                "segments": [
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "blue_color",
+                    "filled": true
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "yellow_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  },
+                  {
+                    "color": "pink_color",
+                    "filled": false
+                  }
+                ]
+              }
+            }
+          },
           "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-nouryoku&nthday=20270102&race=11",
-          "collected_at": "2027-01-01T21:50:38+09:00",
-          "phase": "prefetch",
-          "detail": "更新待ち"
+          "collected_at": "2027-01-02T13:40:34+09:00",
+          "phase": "live"
         },
         "course_last10": {
-          "status": "missing",
-          "value": null,
+          "status": "verified",
+          "value": {
+            "1": {
+              "runs": [
+                {
+                  "runs_ago": 10,
+                  "course": 1,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 9,
+                  "course": 1,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 8,
+                  "course": 1,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 7,
+                  "course": 1,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 6,
+                  "course": 1,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 5,
+                  "course": 1,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 4,
+                  "course": 1,
+                  "finish": "エ"
+                },
+                {
+                  "runs_ago": 3,
+                  "course": 1,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 2,
+                  "course": 1,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 1,
+                  "course": 1,
+                  "finish": "1"
+                }
+              ],
+              "count": 10,
+              "win_rate": 8.9,
+              "average_st": 0.1,
+              "start_order": 1.8
+            },
+            "2": {
+              "runs": [
+                {
+                  "runs_ago": 10,
+                  "course": 2,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 9,
+                  "course": 2,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 8,
+                  "course": 2,
+                  "finish": "欠"
+                },
+                {
+                  "runs_ago": 7,
+                  "course": 2,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 6,
+                  "course": 2,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 5,
+                  "course": 2,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 4,
+                  "course": 2,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 3,
+                  "course": 2,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 2,
+                  "course": 2,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 1,
+                  "course": 2,
+                  "finish": "2"
+                }
+              ],
+              "count": 10,
+              "win_rate": 6.5,
+              "average_st": 0.14,
+              "start_order": 3.0
+            },
+            "3": {
+              "runs": [
+                {
+                  "runs_ago": 10,
+                  "course": 3,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 9,
+                  "course": 3,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 8,
+                  "course": 3,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 7,
+                  "course": 3,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 6,
+                  "course": 3,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 5,
+                  "course": 3,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 4,
+                  "course": 3,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 3,
+                  "course": 3,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 2,
+                  "course": 5,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 1,
+                  "course": 3,
+                  "finish": "1"
+                }
+              ],
+              "count": 10,
+              "win_rate": 6.0,
+              "average_st": 0.13,
+              "start_order": 3.6
+            },
+            "4": {
+              "runs": [
+                {
+                  "runs_ago": 10,
+                  "course": 4,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 9,
+                  "course": 4,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 8,
+                  "course": 3,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 7,
+                  "course": 4,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 6,
+                  "course": 4,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 5,
+                  "course": 4,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 4,
+                  "course": 4,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 3,
+                  "course": 4,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 2,
+                  "course": 5,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 1,
+                  "course": 4,
+                  "finish": "5"
+                }
+              ],
+              "count": 10,
+              "win_rate": 4.0,
+              "average_st": 0.17,
+              "start_order": 3.8
+            },
+            "5": {
+              "runs": [
+                {
+                  "runs_ago": 10,
+                  "course": 5,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 9,
+                  "course": 5,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 8,
+                  "course": 5,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 7,
+                  "course": 5,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 6,
+                  "course": 3,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 5,
+                  "course": 5,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 4,
+                  "course": 5,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 3,
+                  "course": 6,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 2,
+                  "course": 5,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 1,
+                  "course": 5,
+                  "finish": "5"
+                }
+              ],
+              "count": 10,
+              "win_rate": 5.2,
+              "average_st": 0.17,
+              "start_order": 3.9
+            },
+            "6": {
+              "runs": [
+                {
+                  "runs_ago": 10,
+                  "course": 6,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 9,
+                  "course": 6,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 8,
+                  "course": 6,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 7,
+                  "course": 6,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 6,
+                  "course": 6,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 5,
+                  "course": 6,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 4,
+                  "course": 6,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 3,
+                  "course": 6,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 2,
+                  "course": 6,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 1,
+                  "course": 6,
+                  "finish": "4"
+                }
+              ],
+              "count": 10,
+              "win_rate": 3.6,
+              "average_st": 0.19,
+              "start_order": 3.9
+            }
+          },
           "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-waku10&nthday=20270102&race=11",
-          "collected_at": "2027-01-01T21:50:39+09:00",
-          "phase": "prefetch",
-          "detail": "更新待ち"
+          "collected_at": "2027-01-02T13:40:35+09:00",
+          "phase": "live",
+          "detail": "枠番別。進入の空欄は枠なり"
         },
         "score_rate": {
           "status": "missing",
           "value": null,
           "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-tokuhayami&nthday=20270102&race=11",
-          "collected_at": "2027-01-01T21:50:40+09:00",
-          "phase": "prefetch",
+          "collected_at": "2027-01-02T13:40:36+09:00",
+          "phase": "live",
           "detail": "更新待ち"
         },
         "qualification_scenarios": {
           "status": "missing",
           "value": null,
           "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-tokuhayami&nthday=20270102&race=11",
-          "collected_at": "2027-01-01T21:50:40+09:00",
-          "phase": "prefetch",
+          "collected_at": "2027-01-02T13:40:36+09:00",
+          "phase": "live",
           "detail": "更新待ち"
         },
         "reporter_prediction": {
@@ -24250,8 +25013,8 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T21:50:44+09:00",
-          "phase": "prefetch",
+          "collected_at": "2027-01-02T13:41:21+09:00",
+          "phase": "live",
           "detail": "公式競走成績から自作集計。対象日より前の過去365日"
         },
         "racer_techniques": {
@@ -24770,103 +25533,165 @@
             }
           },
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T21:50:44+09:00",
-          "phase": "prefetch",
+          "collected_at": "2027-01-02T13:41:21+09:00",
+          "phase": "live",
           "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
         },
         "extra_rates": {
-          "status": "partial",
+          "status": "verified",
           "value": {
             "1": {
               "registration": "4503",
-              "weight": 51.0,
+              "weight": 52,
               "motor_no": 48,
               "boat_no": 45,
-              "boat_2rate": 33.33
+              "boat_2rate": 33.33,
+              "weight_adjustment": 0,
+              "national_3rate": 71.85,
+              "local_3rate": 78.98,
+              "motor_3rate": 59.15,
+              "boat_3rate": 48.72
             },
             "2": {
               "registration": "4294",
-              "weight": 58.0,
+              "weight": 53.8,
               "motor_no": 47,
               "boat_no": 56,
-              "boat_2rate": 35.98
+              "boat_2rate": 35.98,
+              "weight_adjustment": 0,
+              "national_3rate": 75.25,
+              "local_3rate": 70.22,
+              "motor_3rate": 48.39,
+              "boat_3rate": 50.79
             },
             "3": {
               "registration": "5307",
-              "weight": 51.0,
+              "weight": 52.3,
               "motor_no": 10,
               "boat_no": 47,
-              "boat_2rate": 29.69
+              "boat_2rate": 29.69,
+              "weight_adjustment": 0,
+              "national_3rate": 51.35,
+              "local_3rate": 39.23,
+              "motor_3rate": 49.3,
+              "boat_3rate": 46.35
             },
             "4": {
               "registration": "4006",
-              "weight": 51.0,
+              "weight": 51.5,
               "motor_no": 44,
               "boat_no": 12,
-              "boat_2rate": 36.17
+              "boat_2rate": 36.17,
+              "weight_adjustment": 0.5,
+              "national_3rate": 48.6,
+              "local_3rate": 42.55,
+              "motor_3rate": 53.73,
+              "boat_3rate": 56.91
             },
             "5": {
               "registration": "4661",
-              "weight": 52.0,
+              "weight": 52.3,
               "motor_no": 45,
               "boat_no": 25,
-              "boat_2rate": 30.93
+              "boat_2rate": 30.93,
+              "weight_adjustment": 0,
+              "national_3rate": 63.04,
+              "local_3rate": 59.29,
+              "motor_3rate": 58.62,
+              "boat_3rate": 51.03
             },
             "6": {
               "registration": "4879",
-              "weight": 53.0,
+              "weight": 52,
               "motor_no": 54,
               "boat_no": 37,
-              "boat_2rate": 33.33
+              "boat_2rate": 33.33,
+              "weight_adjustment": 0,
+              "national_3rate": 56.19,
+              "local_3rate": 52.63,
+              "motor_3rate": 45.59,
+              "boat_3rate": 56.61
             }
           },
-          "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T21:50:44+09:00",
-          "phase": "prefetch",
-          "detail": "公式番組表"
+          "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
+          "collected_at": "2027-01-02T13:41:21+09:00",
+          "phase": "live",
+          "detail": "公式番組表+Open API(非公式)"
         },
         "course_fixed": {
           "status": "verified",
           "value": false,
           "source": "https://www1.mbrace.or.jp/od2/",
-          "collected_at": "2027-01-01T21:50:44+09:00",
-          "phase": "prefetch",
+          "collected_at": "2027-01-02T13:41:21+09:00",
+          "phase": "live",
           "detail": "公式番組表の見出し"
         },
         "field_ranks": {
           "status": "derived",
           "value": {
+            "exhibition_time": {
+              "1": 2,
+              "2": 3,
+              "3": 1,
+              "4": 3,
+              "5": 6,
+              "6": 3
+            },
+            "lap_time": {
+              "1": 3,
+              "2": 6,
+              "3": 5,
+              "4": 1,
+              "5": 2,
+              "6": 4
+            },
+            "turn_time": {
+              "1": 1,
+              "2": 4,
+              "3": 5,
+              "4": 2,
+              "5": 3,
+              "6": 6
+            },
+            "straight_time": {
+              "1": 5,
+              "2": 1,
+              "3": 6,
+              "4": 2,
+              "5": 4,
+              "6": 3
+            },
             "national_win": {
               "1": 1,
-              "4": 6,
-              "6": 4,
-              "5": 3,
               "3": 5,
-              "2": 2
+              "6": 4,
+              "2": 2,
+              "5": 3,
+              "4": 6
             },
             "local_win": {
               "1": 1,
-              "4": 5,
-              "6": 4,
-              "5": 3,
               "3": 6,
-              "2": 2
+              "6": 4,
+              "2": 2,
+              "5": 3,
+              "4": 5
             },
             "average_st": {
               "1": 1,
-              "4": 3,
-              "6": 3,
-              "5": 5,
               "3": 6,
-              "2": 2
+              "6": 3,
+              "2": 2,
+              "5": 5,
+              "4": 3
             },
             "motor_2rate": {
               "1": 1,
-              "4": 4,
-              "6": 5,
-              "5": 3,
               "3": 6,
-              "2": 2
+              "6": 5,
+              "2": 2,
+              "5": 3,
+              "4": 4
             },
             "boat_2rate": {
               "1": 3,
@@ -24875,28 +25700,561 @@
               "4": 1,
               "5": 5,
               "6": 3
+            },
+            "ability": {
+              "1": 1,
+              "2": 2,
+              "3": 6,
+              "4": 4,
+              "5": 3,
+              "6": 5
             }
           },
           "source": "保存済みの各項目",
-          "collected_at": "2027-01-01T21:50:44+09:00",
-          "phase": "prefetch",
+          "collected_at": "2027-01-02T13:41:21+09:00",
+          "phase": "live",
           "detail": "6艇内の順位。同じ値は同順位"
         },
         "stabilizer": {
-          "status": "missing",
-          "value": null,
-          "source": "",
-          "collected_at": "2027-01-01T21:50:44+09:00",
-          "phase": "prefetch",
-          "detail": "元データ未取得"
+          "status": "verified",
+          "value": false,
+          "source": "https://www.boatrace.jp/owpc/pc/race/beforeinfo?hd=20270102&jcd=23&rno=11",
+          "collected_at": "2027-01-02T13:41:21+09:00",
+          "phase": "live",
+          "detail": "全国公式の直前情報に「安定板使用」の表示があるか"
         },
         "new_propeller": {
+          "status": "verified",
+          "value": {
+            "1": false,
+            "2": false,
+            "3": false,
+            "4": false,
+            "5": false,
+            "6": false
+          },
+          "source": "https://www.boatrace.jp/owpc/pc/race/beforeinfo?hd=20270102&jcd=23&rno=11",
+          "collected_at": "2027-01-02T13:41:21+09:00",
+          "phase": "live"
+        },
+        "exhibition_time": {
+          "status": "verified",
+          "value": {
+            "1": 6.61,
+            "2": 6.64,
+            "3": 6.57,
+            "4": 6.64,
+            "5": 6.69,
+            "6": 6.64
+          },
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-tenjitime&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:37+09:00",
+          "phase": "live"
+        },
+        "lap_time": {
+          "status": "verified",
+          "value": {
+            "1": 36.6,
+            "2": 36.87,
+            "3": 36.77,
+            "4": 36.28,
+            "5": 36.31,
+            "6": 36.66
+          },
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-tenjitime&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:37+09:00",
+          "phase": "live"
+        },
+        "turn_time": {
+          "status": "verified",
+          "value": {
+            "1": 5.08,
+            "2": 5.4,
+            "3": 5.43,
+            "4": 5.18,
+            "5": 5.21,
+            "6": 5.68
+          },
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-tenjitime&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:37+09:00",
+          "phase": "live"
+        },
+        "straight_time": {
+          "status": "verified",
+          "value": {
+            "1": 7.76,
+            "2": 7.6,
+            "3": 7.8,
+            "4": 7.65,
+            "5": 7.73,
+            "6": 7.67
+          },
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-tenjitime&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:37+09:00",
+          "phase": "live"
+        },
+        "tilt": {
+          "status": "verified",
+          "value": {
+            "1": 0.0,
+            "2": -0.5,
+            "3": 0.0,
+            "4": -0.5,
+            "5": 0.0,
+            "6": -0.5
+          },
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-tenjitime&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:37+09:00",
+          "phase": "live"
+        },
+        "exhibition_rating": {
+          "status": "verified",
+          "value": {
+            "1": 4.0,
+            "2": 4.0,
+            "3": 4.0,
+            "4": 4.0,
+            "5": 4.0,
+            "6": 4.0
+          },
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-tenjitime&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:37+09:00",
+          "phase": "live"
+        },
+        "meeting_st": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "average_st": 0.12,
+              "start_order": 1.9
+            },
+            "2": {
+              "average_st": 0.16,
+              "start_order": 3.6
+            },
+            "3": {
+              "average_st": 0.16,
+              "start_order": 3.6
+            },
+            "4": {
+              "average_st": 0.21,
+              "start_order": 4.3
+            },
+            "5": {
+              "average_st": 0.13,
+              "start_order": 3.1
+            },
+            "6": {
+              "average_st": 0.13,
+              "start_order": 3.0
+            }
+          },
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-sttenji&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:38+09:00",
+          "phase": "live"
+        },
+        "entry_order": {
+          "status": "verified",
+          "value": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-sttenji&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:38+09:00",
+          "phase": "live"
+        },
+        "exhibition_st": {
+          "status": "verified",
+          "value": {
+            "1": 0.01,
+            "2": 0.02,
+            "3": "F.05",
+            "4": 0.09,
+            "5": "F.11",
+            "6": 0.04
+          },
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-sttenji&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:38+09:00",
+          "phase": "live"
+        },
+        "parts": {
+          "status": "verified",
+          "value": {
+            "1": "公式欄空白",
+            "2": "公式欄空白",
+            "3": "公式欄空白",
+            "4": "公式欄空白",
+            "5": "公式欄空白",
+            "6": "公式欄空白"
+          },
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-sttenji&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:38+09:00",
+          "phase": "live"
+        },
+        "start_exhibition_evaluation": {
+          "status": "derived",
+          "value": {
+            "order": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "st": {
+              "1": 0.01,
+              "2": 0.02,
+              "3": "F.05",
+              "4": 0.09,
+              "5": "F.11",
+              "6": 0.04
+            },
+            "method": "official measured data only; no invented grade"
+          },
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-sttenji&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:38+09:00",
+          "phase": "live"
+        },
+        "exhibition_weather": {
+          "status": "verified",
+          "value": {
+            "weather": "くもり",
+            "direction": "西 (向い風)",
+            "wind": "4m",
+            "wave": "4cm",
+            "air_temp": "6.0°C",
+            "water_temp": "8.0°C"
+          },
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-sttenji&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:38+09:00",
+          "phase": "live",
+          "detail": "水面気象状況 10R終了時点；公式展示欄の直前レース時点の気象（実際の展示時刻の測定値とは区別）",
+          "observation_label": "水面気象状況 10R終了時点",
+          "reference_only": true
+        },
+        "expert_prediction": {
+          "status": "verified",
+          "value": {
+            "title": "【上野がイン逃げ】",
+            "comment": "上野がインでここは先にまわって行くとみた。富永が今節はいいまくり差しを決めており、ここも攻め期待。古賀は2コースから残して行く。",
+            "focus": [
+              "(本命)1-235-235",
+              "(押さえ)3-1-25"
+            ],
+            "confidence": 65.0
+          },
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-cyokuzenyosou&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:39+09:00",
+          "phase": "live",
+          "detail": "からつ専属解説者の直前予想"
+        },
+        "latest_comments": {
+          "status": "verified",
+          "value": {
+            "1": "直線でケツ振りの症状があるが問題はなさそう。ペラで微調整していく。Sは行きづらい。(13:08現在)",
+            "2": "出足は悪くなさそうだけどS含めて自分の体感と合っていない。舟券絡みたい。(13:08現在)",
+            "3": "合ってないけど直線は普通あるしSもしやすい。ペラで微調整程度でいく。(12:03現在)",
+            "4": "出足も悪くないし伸びも普通はある。現状維持で行けるように微調整。Sは自分の中では勘通り。(12:03現在)",
+            "5": "舟足自体は悪くはないが日替わりで今日は何とも言えない感じ。特徴出したくてペラ調整をした。(13:11現在)",
+            "6": "舟足は良いと思う。調整を昨日と逆にして、離れが弱くなったが出足の良いところが出て進んだ。(13:11現在)"
+          },
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-comment&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:41+09:00",
+          "phase": "live",
+          "detail": "直前コメント。ない艇は空欄"
+        },
+        "result": {
           "status": "missing",
           "value": null,
-          "source": "",
-          "collected_at": "2027-01-01T21:50:44+09:00",
-          "phase": "prefetch",
-          "detail": "元データ未取得"
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-result&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:42+09:00",
+          "phase": "live",
+          "detail": "更新待ち"
+        },
+        "payout": {
+          "status": "missing",
+          "value": null,
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-result&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:42+09:00",
+          "phase": "live",
+          "detail": "更新待ち"
+        },
+        "race_weather": {
+          "status": "missing",
+          "value": null,
+          "source": "https://www.boatrace-karatsu.jp/sp/index.php?page=yosou-result&nthday=20270102&race=11",
+          "collected_at": "2027-01-02T13:40:42+09:00",
+          "phase": "live",
+          "detail": "更新待ち"
+        },
+        "odds": {
+          "status": "verified",
+          "value": {
+            "type": "snapshot",
+            "combinations": {
+              "1-2-3": 3.7,
+              "2-1-3": 37.8,
+              "3-1-2": 68.3,
+              "4-1-2": 245.7,
+              "5-1-2": 216.6,
+              "6-1-2": 547.9,
+              "1-2-4": 6.8,
+              "2-1-4": 57.7,
+              "3-1-4": 130.5,
+              "4-1-3": 507.2,
+              "5-1-3": 430.4,
+              "6-1-3": 1089.0,
+              "1-2-5": 6.2,
+              "2-1-5": 50.3,
+              "3-1-5": 121.2,
+              "4-1-5": 408.1,
+              "5-1-4": 716.4,
+              "6-1-4": 1164.0,
+              "1-2-6": 17.6,
+              "2-1-6": 101.8,
+              "3-1-6": 214.7,
+              "4-1-6": 550.8,
+              "5-1-6": 602.6,
+              "6-1-5": 1177.0,
+              "1-3-2": 9.3,
+              "2-3-1": 108.5,
+              "3-2-1": 130.0,
+              "4-2-1": 457.3,
+              "5-2-1": 304.9,
+              "6-2-1": 1014.0,
+              "1-3-4": 19.2,
+              "2-3-4": 348.4,
+              "3-2-4": 383.7,
+              "4-2-3": 788.1,
+              "5-2-3": 957.5,
+              "6-2-3": 1296.0,
+              "1-3-5": 16.2,
+              "2-3-5": 371.2,
+              "3-2-5": 472.1,
+              "4-2-5": 632.4,
+              "5-2-4": 1113.0,
+              "6-2-4": 1600.0,
+              "1-3-6": 37.6,
+              "2-3-6": 494.9,
+              "3-2-6": 474.3,
+              "4-2-6": 868.2,
+              "5-2-6": 1078.0,
+              "6-2-5": 1626.0,
+              "1-4-2": 24.4,
+              "2-4-1": 288.6,
+              "3-4-1": 481.0,
+              "4-3-1": 875.7,
+              "5-3-1": 661.0,
+              "6-3-1": 2090.0,
+              "1-4-3": 43.5,
+              "2-4-3": 556.8,
+              "3-4-2": 578.8,
+              "4-3-2": 1056.0,
+              "5-3-2": 1067.0,
+              "6-3-2": 1600.0,
+              "1-4-5": 56.5,
+              "2-4-5": 578.8,
+              "3-4-5": 547.9,
+              "4-3-5": 1423.0,
+              "5-3-4": 1506.0,
+              "6-3-4": 2008.0,
+              "1-4-6": 81.1,
+              "2-4-6": 701.7,
+              "3-4-6": 860.9,
+              "4-3-6": 1484.0,
+              "5-3-6": 1313.0,
+              "6-3-5": 2382.0,
+              "1-5-2": 26.2,
+              "2-5-1": 187.9,
+              "3-5-1": 447.4,
+              "4-5-1": 706.6,
+              "5-4-1": 1463.0,
+              "6-4-1": 2276.0,
+              "1-5-3": 45.3,
+              "2-5-3": 665.3,
+              "3-5-2": 661.0,
+              "4-5-2": 914.7,
+              "5-4-2": 1101.0,
+              "6-4-2": 1707.0,
+              "1-5-4": 81.8,
+              "2-5-4": 711.5,
+              "3-5-4": 898.7,
+              "4-5-3": 1348.0,
+              "5-4-3": 2134.0,
+              "6-4-3": 2927.0,
+              "1-5-6": 71.4,
+              "2-5-6": 606.2,
+              "3-5-6": 794.2,
+              "4-5-6": 890.9,
+              "5-4-6": 1443.0,
+              "6-4-5": 2927.0,
+              "1-6-2": 84.5,
+              "2-6-1": 507.2,
+              "3-6-1": 1089.0,
+              "4-6-1": 1280.0,
+              "5-6-1": 1330.0,
+              "6-5-1": 2008.0,
+              "1-6-3": 144.9,
+              "2-6-3": 1034.0,
+              "3-6-2": 939.9,
+              "4-6-2": 1463.0,
+              "5-6-2": 1280.0,
+              "6-5-2": 2179.0,
+              "1-6-4": 186.9,
+              "2-6-4": 1089.0,
+              "3-6-4": 1249.0,
+              "4-6-3": 1679.0,
+              "5-6-3": 1463.0,
+              "6-5-3": 2179.0,
+              "1-6-5": 174.5,
+              "2-6-5": 1151.0,
+              "3-6-5": 1280.0,
+              "4-6-5": 1626.0,
+              "5-6-4": 2049.0,
+              "6-5-4": 2179.0
+            }
+          },
+          "source": "https://www.boatrace.jp/owpc/pc/race/odds3t?hd=20270102&jcd=23&rno=11",
+          "collected_at": "2027-01-02T13:41:01+09:00",
+          "phase": "live",
+          "detail": "全国公式補助。取得時点を記録"
+        },
+        "odds_before": {
+          "status": "verified",
+          "value": {
+            "type": "snapshot",
+            "combinations": {
+              "1-2-3": 3.7,
+              "2-1-3": 37.8,
+              "3-1-2": 68.3,
+              "4-1-2": 245.7,
+              "5-1-2": 216.6,
+              "6-1-2": 547.9,
+              "1-2-4": 6.8,
+              "2-1-4": 57.7,
+              "3-1-4": 130.5,
+              "4-1-3": 507.2,
+              "5-1-3": 430.4,
+              "6-1-3": 1089.0,
+              "1-2-5": 6.2,
+              "2-1-5": 50.3,
+              "3-1-5": 121.2,
+              "4-1-5": 408.1,
+              "5-1-4": 716.4,
+              "6-1-4": 1164.0,
+              "1-2-6": 17.6,
+              "2-1-6": 101.8,
+              "3-1-6": 214.7,
+              "4-1-6": 550.8,
+              "5-1-6": 602.6,
+              "6-1-5": 1177.0,
+              "1-3-2": 9.3,
+              "2-3-1": 108.5,
+              "3-2-1": 130.0,
+              "4-2-1": 457.3,
+              "5-2-1": 304.9,
+              "6-2-1": 1014.0,
+              "1-3-4": 19.2,
+              "2-3-4": 348.4,
+              "3-2-4": 383.7,
+              "4-2-3": 788.1,
+              "5-2-3": 957.5,
+              "6-2-3": 1296.0,
+              "1-3-5": 16.2,
+              "2-3-5": 371.2,
+              "3-2-5": 472.1,
+              "4-2-5": 632.4,
+              "5-2-4": 1113.0,
+              "6-2-4": 1600.0,
+              "1-3-6": 37.6,
+              "2-3-6": 494.9,
+              "3-2-6": 474.3,
+              "4-2-6": 868.2,
+              "5-2-6": 1078.0,
+              "6-2-5": 1626.0,
+              "1-4-2": 24.4,
+              "2-4-1": 288.6,
+              "3-4-1": 481.0,
+              "4-3-1": 875.7,
+              "5-3-1": 661.0,
+              "6-3-1": 2090.0,
+              "1-4-3": 43.5,
+              "2-4-3": 556.8,
+              "3-4-2": 578.8,
+              "4-3-2": 1056.0,
+              "5-3-2": 1067.0,
+              "6-3-2": 1600.0,
+              "1-4-5": 56.5,
+              "2-4-5": 578.8,
+              "3-4-5": 547.9,
+              "4-3-5": 1423.0,
+              "5-3-4": 1506.0,
+              "6-3-4": 2008.0,
+              "1-4-6": 81.1,
+              "2-4-6": 701.7,
+              "3-4-6": 860.9,
+              "4-3-6": 1484.0,
+              "5-3-6": 1313.0,
+              "6-3-5": 2382.0,
+              "1-5-2": 26.2,
+              "2-5-1": 187.9,
+              "3-5-1": 447.4,
+              "4-5-1": 706.6,
+              "5-4-1": 1463.0,
+              "6-4-1": 2276.0,
+              "1-5-3": 45.3,
+              "2-5-3": 665.3,
+              "3-5-2": 661.0,
+              "4-5-2": 914.7,
+              "5-4-2": 1101.0,
+              "6-4-2": 1707.0,
+              "1-5-4": 81.8,
+              "2-5-4": 711.5,
+              "3-5-4": 898.7,
+              "4-5-3": 1348.0,
+              "5-4-3": 2134.0,
+              "6-4-3": 2927.0,
+              "1-5-6": 71.4,
+              "2-5-6": 606.2,
+              "3-5-6": 794.2,
+              "4-5-6": 890.9,
+              "5-4-6": 1443.0,
+              "6-4-5": 2927.0,
+              "1-6-2": 84.5,
+              "2-6-1": 507.2,
+              "3-6-1": 1089.0,
+              "4-6-1": 1280.0,
+              "5-6-1": 1330.0,
+              "6-5-1": 2008.0,
+              "1-6-3": 144.9,
+              "2-6-3": 1034.0,
+              "3-6-2": 939.9,
+              "4-6-2": 1463.0,
+              "5-6-2": 1280.0,
+              "6-5-2": 2179.0,
+              "1-6-4": 186.9,
+              "2-6-4": 1089.0,
+              "3-6-4": 1249.0,
+              "4-6-3": 1679.0,
+              "5-6-3": 1463.0,
+              "6-5-3": 2179.0,
+              "1-6-5": 174.5,
+              "2-6-5": 1151.0,
+              "3-6-5": 1280.0,
+              "4-6-5": 1626.0,
+              "5-6-4": 2049.0,
+              "6-5-4": 2179.0
+            }
+          },
+          "source": "https://www.boatrace.jp/owpc/pc/race/odds3t?hd=20270102&jcd=23&rno=11",
+          "collected_at": "2027-01-02T13:41:01+09:00",
+          "phase": "live",
+          "detail": "全国公式補助。取得時点を記録"
         }
       },
       "attempts": [
@@ -24920,36 +26278,50 @@
             "course_stats": "verified",
             "pre_inspection_time": "verified"
           }
+        },
+        {
+          "at": "2027-01-02T13:41:21+09:00",
+          "phase": "live",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "meeting_results": "verified",
+            "ability": "verified",
+            "course_last10": "verified",
+            "score_rate": "missing",
+            "qualification_scenarios": "missing",
+            "exhibition_time": "verified",
+            "lap_time": "verified",
+            "turn_time": "verified",
+            "straight_time": "verified",
+            "tilt": "verified",
+            "exhibition_rating": "verified",
+            "meeting_st": "verified",
+            "entry_order": "verified",
+            "exhibition_st": "verified",
+            "parts": "verified",
+            "start_exhibition_evaluation": "derived",
+            "exhibition_weather": "verified",
+            "expert_prediction": "verified",
+            "latest_comments": "verified",
+            "result": "missing",
+            "payout": "missing",
+            "race_weather": "missing",
+            "odds": "verified",
+            "stabilizer": "verified",
+            "new_propeller": "verified"
+          }
         }
       ],
       "missing": [
-        "ability",
-        "course_last10",
         "score_rate",
         "qualification_scenarios",
-        "meeting_st",
-        "exhibition_st",
-        "entry_order",
-        "exhibition_time",
-        "lap_time",
-        "turn_time",
-        "straight_time",
-        "tilt",
-        "parts",
-        "exhibition_weather",
-        "start_exhibition_evaluation",
-        "odds",
         "result",
         "payout",
-        "race_weather",
-        "extra_rates",
-        "stabilizer",
-        "new_propeller",
-        "expert_prediction",
-        "exhibition_rating",
-        "latest_comments"
+        "race_weather"
       ],
-      "missing_rate": 0.625
+      "missing_rate": 0.125
     },
     "12": {
       "fields": {
@@ -27267,5 +28639,5 @@
     }
   },
   "meeting_status": "held",
-  "updated_at": "2027-01-01T21:50:53+09:00"
+  "updated_at": "2027-01-02T13:41:21+09:00"
 }
