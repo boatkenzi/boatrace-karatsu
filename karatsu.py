@@ -244,3 +244,23 @@ def pre_inspection(s):
         if m: out[m[1]]={'time':number(v[7],5,9),'motor_no':number(v[2],1,999)}
     if not out: raise ValueError('前検タイムがない')
     return out
+
+def score_ranking(s):
+    """得点率ランキング(全選手)。集計時点の表示も一緒に返す。"""
+    t=table(s,'table.group');rows=[r for r in t.find_all('tr') if r.find('td')];out={}
+    for i in range(0,len(rows)-1,2):
+        main,sub=cells(rows[i]),cells(rows[i+1])
+        if len(main)!=7 or len(sub)!=1: continue
+        m=re.match(r'(\d{4})\s*/\s*([AB][12])\s+(.+)',text(main[1]))
+        if not m: continue
+        out[m.group(1)]={'rank':number(main[0].get_text(),1,100),'grade':m.group(2),'name':clean(m.group(3)),
+                         'rate':number(main[2].get_text(),-20,20),'points':number(main[3].get_text(),-100,200),
+                         'deduction':number(main[4].get_text(),0,100),'starts':number(main[5].get_text(),0,30),
+                         'best_time':text(main[6]),'meeting_results':compact(sub[0].get_text())}
+    if not out: raise ValueError('得点率ランキングが読めない')
+    body=compact(s.get_text())
+    asof=re.search(r'(\d{4})年(\d{1,2})月(\d{1,2})日([0-9０-９]+)日目第(\d+)R終了時点',body)
+    return {'racers':out,'qualifying_finished':'予選最終日終了時点' in body,
+            'final_day':'予選最終日' in body and '予選最終日終了時点' not in body,
+            'asof':('-'.join((asof.group(1),asof.group(2).zfill(2),asof.group(3).zfill(2))) if asof else None),
+            'asof_day_race':(int(compact(asof.group(4))),int(asof.group(5))) if asof else None}

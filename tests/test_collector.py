@@ -1,5 +1,5 @@
 import unittest
-from collector import st,merge,ALL
+from collector import st,merge,ALL,COMBOS
 
 class ReliabilityTests(unittest.TestCase):
     def test_odds_retry_then_success(self):
@@ -112,7 +112,7 @@ def card(day='20270101',race='1'):
     return f'<option selected data-url="?nthday={day}&race={race}"></option><table class="syussou">'+''.join(rows)+'</table>'
 
 class KaratsuTests(unittest.TestCase):
-    def test_items(self): self.assertEqual(len(ALL),len(set(ALL)));self.assertEqual(len(ALL),40)
+    def test_items(self): self.assertEqual(len(ALL),len(set(ALL)));self.assertEqual(len(ALL),46)
     def test_card_and_no_lookahead(self):
         import karatsu
         s=karatsu.soup(card());karatsu.check_page(s,'2027-01-01',1)
@@ -129,5 +129,95 @@ class KaratsuTests(unittest.TestCase):
     def test_missing_lane_rejected(self):
         import karatsu
         with self.assertRaises(ValueError): karatsu.groups(karatsu.soup('<table><tr><td class="waku">1</td></tr></table>').table)
+
+class WindTests(unittest.TestCase):
+    def test_relation_matches_official_labels(self):
+        import wind
+        # からつ公式の気象表示で確認: 北=追い風, 北西=右横風
+        self.assertEqual([wind.RELATION[k] for k in ('北','北西','南')],[ '追い風','右横風','向い風']);self.assertEqual(len(wind.RELATION),9)
+    def test_parse(self):
+        import wind
+        t="23KBGN\n   1R       予選                 H1800m  晴　  風  北　 6m  波　  6cm\n  12R       優勝戦               H1200m  曇り  風  無風　 0m  波　  0cm\n23KEND"
+        self.assertEqual(wind.parse(t,'2026-12-31'),[['2026-12-31','1','晴','北','6','6'],['2026-12-31','12','曇り','無風','0','0']])
+    def test_label_mismatch_rejected(self):
+        import wind
+        t=wind.table([['2026-12-01','23',str(i),'逃げ']+[f'{4000+c}:{c}:0.10' for c in range(1,7)] for i in range(1,13)],[['2026-12-01',str(i),'晴','北','6','3'] for i in range(1,13)],'2027-01-01')
+        self.assertEqual(wind.match(t,{'direction':'北 (追い風)','wind':'6m'})['relation'],'追い風')
+        with self.assertRaises(ValueError): wind.match(t,{'direction':'北 (向い風)','wind':'6m'})
+
+class ScratchTests(unittest.TestCase):
+    def f(self,blank='',empty='',hole=None):
+        c={k:(None if set(k.split('-'))&set(empty) else 10.0) for k in COMBOS}
+        if hole: c[hole]=None
+        return {'exhibition_time':{'value':{k:None if k in blank else 6.8 for k in '123456'}},'odds':{'value':{'combinations':c}}}
+    def test_found_and_none(self):
+        import scratch
+        self.assertEqual(scratch.find(self.f('6','6'))[0],['6']);self.assertEqual(scratch.find(self.f())[0],[])
+    def test_unclear_is_not_guessed(self):
+        import scratch
+        for x in (self.f('123456'),self.f('2',''),self.f('','2'),self.f('','','1-2-3'),{}):
+            with self.assertRaises(ValueError): scratch.find(x)
+    def test_result_wins(self):
+        import collector as c
+        f=self.f('2','');f['result']={'value':{k:{'finish':'欠' if k=='2' else k} for k in '123456'}};c.set_scratched(f,'archive')
+        self.assertEqual((f['scratched']['value'],f['scratched']['status']),(['2'],'derived'))
+
+def ranking_doc(final=True):
+    # 18位の得点率が6.00になるランキングと、対象レースの6艇
+    ranking={str(5000+i):{'rate':round(9.0-0.2*i,2),'rank':i+1,'starts':5,'points':round((9.0-0.2*i)*5,1)} for i in range(30)}
+    ranking['4001']={'rate':7.0,'rank':10,'starts':5,'points':35}   # 6着でも線の上
+    ranking['4002']={'rate':5.8,'rank':20,'starts':5,'points':29}   # 3着以内
+    ranking['4003']={'rate':3.0,'rank':40,'starts':5,'points':15}   # 1着でも届かない
+    for k in '456': ranking['400'+k]={'rate':6.0,'rank':18,'starts':5,'points':30}
+    scen={'1':[{'finish':i,'rate':r} for i,r in enumerate([8,7.6,7.3,7.0,6.7,6.4],1)],
+          '2':[{'finish':i,'rate':r} for i,r in enumerate([7,6.6,6.2,5.9,5.6,5.3],1)],
+          '3':[{'finish':i,'rate':r} for i,r in enumerate([4.2,3.9,3.6,3.3,3.0,2.8],1)]}
+    for k in '456': scen[k]=[{'finish':i,'rate':r} for i,r in enumerate([7.5,7.1,6.8,6.5,6.2,6.0],1)]
+    entries={r:{k:str(4000+int(k)) if r==1 else str(6000+r*10+int(k)) for k in '123456'} for r in range(1,13)}
+    entries[10]['1']='4002'  # 2号艇は今日もう1走ある
+    return entries,ranking,scen
+
+class ScoringTests(unittest.TestCase):
+    def test_battle_labels_final_day(self):
+        import scoring
+        entries,ranking,scen=ranking_doc()
+        v=scoring.battle(1,entries,ranking,scen,True)
+        self.assertEqual(v['stage'],'予選最終日');self.assertEqual(v['boats']['1']['border_rate'],6.0)
+        self.assertEqual(v['boats']['1']['label'],'安全圏')
+        self.assertEqual((v['boats']['2']['label'],v['boats']['2']['condition'][:4],v['boats']['2']['races_left_today']),('勝負駆け','3着以内',[1,10]))
+        self.assertEqual(v['boats']['3']['label'],'届かない')
+        self.assertEqual(v['boats']['2']['needed_points'],13)  # 6.0*(5+2)-29
+    def test_battle_labels_not_final(self):
+        import scoring
+        entries,ranking,scen=ranking_doc()
+        v=scoring.battle(1,entries,ranking,scen,False)
+        self.assertEqual(v['boats']['1']['label'],'今日は線の上を保てる')
+        self.assertEqual(v['boats']['2']['label'],'今日の着順しだいで線の上')
+    def test_border_needs_18(self):
+        import scoring
+        entries,ranking,scen=ranking_doc()
+        with self.assertRaises(ValueError): scoring.battle(1,entries,{'4001':ranking['4001']},scen,True)
+    def test_ranking_parse(self):
+        import karatsu
+        rows=''.join(f"<tr><td>{i}</td><td>{5000+i} / A1 選手{i}</td><td>{9-0.1*i:.2f}</td><td>{50-i}</td><td></td><td>5</td><td>1'47\"0</td></tr><tr><td>１ ２</td></tr>" for i in range(1,25))
+        s=karatsu.soup(f"<p>予選最終日終了時点のデータを表示しています 2027年1月1日 ４日目 第12R終了時点</p><table class='group'>{rows}</table>")
+        r=karatsu.score_ranking(s)
+        self.assertEqual(len(r['racers']),24);self.assertTrue(r['qualifying_finished']);self.assertEqual(r['asof'],'2027-01-01');self.assertEqual(r['asof_day_race'],(4,12))
+    def test_leg_marks(self):
+        import karatsu
+        cell='<span class="item_ttl">出足 ：<img src="/sp/page/yosou/images/ico-mark-01.svg"></span><span class="item_ttl">伸び足：<img src="/sp/page/yosou/images/ico-mark-02.svg"></span><span class="item_ttl">素性 ：<span class="sujyo">Ｂ</span></span>'
+        html=card().replace('<span class="item_ttl">素性 ：<span class="sujyo">Ａ</span></span>',cell)
+        grade=karatsu.syussou(karatsu.soup(html),'2027-01-01')[5]
+        self.assertEqual(grade['1'],{'出足':'◎','伸び足':'○','素性':'B'})
+
+class FormTests(unittest.TestCase):
+    def test_period_stats_no_lookahead(self):
+        import collector as c,form,stats
+        rows=stats.parse_results(K,'2026-12-30')+stats.parse_results(K,'2027-01-01')
+        f={'entry':{'value':{k:{'registration':r} for k,r in zip('123456',['5382','4709','5271','4004','4005','4006'])}}}
+        form.apply(f,rows,'2027-01-01','23','morning',c.field,c.failure)
+        v=f['period_stats'];self.assertEqual(v['status'],'derived')
+        self.assertEqual(v['value']['1']['course'],1);self.assertEqual(v['value']['1']['1か月']['starts'],1)
+        self.assertEqual(v['value']['1']['当地1年']['top2_rate'],100.0)
 
 if __name__=='__main__': unittest.main()
